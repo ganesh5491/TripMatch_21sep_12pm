@@ -7,12 +7,20 @@ import Navigation from "@/components/Navigation";
 import ThemeToggle from "@/components/ThemeToggle";
 import Footer from "@/components/Footer";
 import Home from "@/pages/Home";
+import Discover from "@/pages/Discover";
+import Match from "@/pages/Match";
+import Chat from "@/pages/Chat";
+import MyTrips from "@/pages/MyTrips";
 import NotFound from "@/pages/not-found";
 
 function Router() {
   return (
     <Switch>
       <Route path="/" component={Home} />
+      <Route path="/discover" component={Discover} />
+      <Route path="/match" component={Match} />
+      <Route path="/chat" component={Chat} />
+      <Route path="/trips" component={MyTrips} />
       {/* Fallback to 404 */}
       <Route component={NotFound} />
     </Switch>
