@@ -11,6 +11,7 @@ import Discover from "@/pages/Discover";
 import Match from "@/pages/Match";
 import Chat from "@/pages/Chat";
 import MyTrips from "@/pages/MyTrips";
+import Profile from "@/pages/Profile";
 import NotFound from "@/pages/not-found";
 
 function Router() {
@@ -21,6 +22,7 @@ function Router() {
       <Route path="/match" component={Match} />
       <Route path="/chat" component={Chat} />
       <Route path="/trips" component={MyTrips} />
+      <Route path="/profile" component={Profile} />
       {/* Fallback to 404 */}
       <Route component={NotFound} />
     </Switch>

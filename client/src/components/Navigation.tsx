@@ -7,7 +7,6 @@ import {
   Map, 
   Heart, 
   User, 
-  Settings, 
   Menu, 
   X 
 } from "lucide-react";
@@ -69,13 +68,8 @@ export default function Navigation({ user }: NavigationProps) {
           <div className="flex items-center space-x-4">
             {user ? (
               <div className="flex items-center space-x-3">
-                <Link href="/settings">
-                  <Button variant="ghost" size="icon" data-testid="button-settings">
-                    <Settings className="h-4 w-4" />
-                  </Button>
-                </Link>
                 <Link href="/profile">
-                  <Avatar className="h-8 w-8">
+                  <Avatar className="h-8 w-8 hover-elevate cursor-pointer">
                     <AvatarImage src={user.avatar} alt={user.name} />
                     <AvatarFallback>{user.name.charAt(0)}</AvatarFallback>
                   </Avatar>
